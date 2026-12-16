@@ -21,7 +21,7 @@ No external libraries, no files, no APIs. Just plain Python.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/hangman-game.git
+git clone https://github.com/sakshamshakdwip/hangman-game.git
 cd hangman-game
 
 # 2. Run the game
